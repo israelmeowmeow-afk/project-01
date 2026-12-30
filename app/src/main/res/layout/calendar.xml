@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="10dp" android:background="@drawable/bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:id="@+id/prev" android:layout_width="48dp" android:layout_height="40dp" android:gravity="center" android:text="‹" android:textSize="30sp" android:textColor="@color/w_text" />
+        <TextView android:id="@+id/month" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/w_text" />
+        <TextView android:id="@+id/next" android:layout_width="48dp" android:layout_height="40dp" android:gravity="center" android:text="›" android:textSize="30sp" android:textColor="@color/w_text" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/grid" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <TextView android:id="@+id/picked" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="6dp" android:textSize="15sp" android:textStyle="bold" android:textColor="@color/w_muted" />
+    <ListView android:id="@+id/dayList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:divider="@null" />
+</LinearLayout>
