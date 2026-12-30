@@ -93,6 +93,7 @@ class WidgetProvider : AppWidgetProvider() {
         }
 
         private fun render(ctx: Context, raw: String?, offline: Boolean) {
+            CalendarProvider.render(ctx)
             val mgr = AppWidgetManager.getInstance(ctx)
             val ids = mgr.getAppWidgetIds(ComponentName(ctx, WidgetProvider::class.java))
             if (ids.isEmpty()) return
